@@ -13,8 +13,8 @@
     }
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "sponsorkit": "^18.0.0",
+    "@types/node": "^26.6.11",
+    "sponsorkit": "^19.0.0",
     "taze": "^21.3.0"
   }
 }
