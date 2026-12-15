@@ -139,7 +139,3 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
-
-# Keep skills locally, sync skills with skills-lock.json
-.agents/skills
-.claude/skills
