@@ -12,9 +12,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Setup Mise
-        uses: lumirelle/workflows/setup-mise@v10
+        uses: lumirelle/workflows/setup-mise@v12
         with:
-          cache-preset: 'mise-task,nub'
+          cache-preset: nub
           persist-credentials: true
 
       - name: Update sponsors
