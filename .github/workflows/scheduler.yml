@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Setup Mise
-        uses: lumirelle/workflows/setup-mise@v12
+        uses: lumirelle/workflows/setup-mise@v13
         with:
           cache-preset: aube
           persist-credentials: true
