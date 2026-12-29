@@ -14,7 +14,7 @@ jobs:
       - name: Setup Mise
         uses: lumirelle/workflows/setup-mise@v12
         with:
-          cache-preset: nub
+          cache-preset: aube
           persist-credentials: true
 
       - name: Update sponsors
